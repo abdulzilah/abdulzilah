@@ -8,7 +8,14 @@ I'm based in Damascus, Syria.
 
 **[Sync Partners](https://syncpartners.online)**: a restaurant operations and ordering platform for Syria and Lebanon. Most of the interesting problems come from the environment: connections that drop mid-service, no card payments, and staff working in both Arabic and English. That pushed Sync toward an offline-first design, where restaurants keep taking orders through an outage and sort out conflicts once they're back online.
 
-Sync itself is closed source, but I wrote up how it works in [sync-showcase](https://github.com/abdulzilah/sync-showcase), which covers the architecture, the offline-sync design, and a [small demo](https://abdulzilah.github.io/sync-showcase/demo/sync-center/) you can play with.
+If you want to try it, the site has a walkthrough of the [manager and customer journeys](https://partners.syncpartners.online/demo) with sample data.
+
+I also wrote up a few of the harder decisions as case studies:
+- [Offline-first ordering](https://syncpartners.online/case-study)
+- [Telegram login and order updates](https://syncpartners.online/case-study-verification)
+- [Continuity](https://syncpartners.online/case-study-continuity)
+
+Sync itself is closed source. For the technical side, [sync-showcase](https://github.com/abdulzilah/sync-showcase) covers the architecture and offline-sync design, plus a [small conflict-resolution demo](https://abdulzilah.github.io/sync-showcase/demo/sync-center/).
 
 ## What I like working on
 
