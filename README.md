@@ -22,3 +22,7 @@ The product also covers 11 staff roles with per-restaurant memberships and PIN p
 - More case studies: [offline](https://syncpartners.online/case-study) · [Telegram login](https://syncpartners.online/case-study-verification) · [continuity](https://syncpartners.online/case-study-continuity)
 
 The product repositories are private. This profile is the public summary; the site and case studies are the best place to see the work.
+
+## Contact
+
+Get in touch: [LinkedIn](https://www.linkedin.com/in/abdulelah-alsbiei)
