@@ -1,28 +1,26 @@
-# Abdulelah Alsbiei
+# Hi, I'm Abed
 
-**Founder & Product Lead, [Sync Partners](https://syncpartners.online)** — a bilingual (English/Arabic) operations and direct-ordering platform for restaurants. Technical product manager and product owner, based in Damascus and open to remote product, partnerships, customer success and operations roles with Gulf companies.
+I work where product and engineering meet: figuring out what's worth building, then building it. I started as a Flutter engineer, moved into product ownership, and these days I do both.
 
-Sync is the product brand of Catalyst Technologies. I lead a small team and build hands-on across a Flutter manager app, a customer app/PWA, a Node.js backend and a Next.js super-admin.
+I'm based in Damascus, Syria.
 
-## What Sync is built to do
+## What I'm working on
 
-**Monetization for a market without card payments.** Free, Lite and Pro plans with monthly order caps (300 / 1,000 / unlimited), a 14-day Pro trial, and a ledger-based wallet. Restaurants pay with ShamCash; a superadmin verifies each payment. (No card-network integration — that is a deliberate design for Syria.)
+**[Sync Partners](https://syncpartners.online)**: a restaurant operations and ordering platform for Syria and Lebanon. Most of the interesting problems come from the environment: connections that drop mid-service, no card payments, and staff working in both Arabic and English. That pushed Sync toward an offline-first design, where restaurants keep taking orders through an outage and sort out conflicts once they're back online.
 
-**Offline-first operations.** An AES-256-GCM encrypted order queue with safe, idempotent retries; server-locked prices for offline cash orders; version-based conflict detection; and a Sync Center screen, so restaurants can keep selling when connectivity drops. Case study: [syncpartners.online/case-study](https://syncpartners.online/case-study).
+Sync itself is closed source, but I wrote up how it works in [sync-showcase](https://github.com/abdulzilah/sync-showcase), which covers the architecture, the offline-sync design, and a [small demo](https://abdulzilah.github.io/sync-showcase/demo/sync-center/) you can play with.
 
-**Release and audit discipline.** 48 versioned releases between 31 May and 7 Dec 2026, 379 merged pull requests, and CI that analyzes, tests and deploys on every merge. On 1 Dec 2026 I ran a system-wide audit across the admin app, the customer app and the backend, and closed 66 findings in a two-day fix pass.
+## What I like working on
 
-The product also covers 11 staff roles with per-restaurant memberships and PIN protection, 58 feature modules on six platforms (Android, iOS, web/PWA, Windows, macOS, Linux), 12,904 matched English/Arabic strings with right-to-left layout, SYP/USD pricing, and a Telegram ordering bot plus passwordless Telegram-widget login ([case study](https://syncpartners.online/case-study-verification)).
+- Products that have to work under real constraints, not ideal ones
+- Offline-first and sync problems
+- Bilingual and RTL interfaces
+- Small teams that ship often
 
-## Try it
+## Tools I use most
 
-- Product site: [syncpartners.online](https://syncpartners.online)
-- Live demo: [partners.syncpartners.online/demo](https://partners.syncpartners.online/demo)
-- Showcase repo: [github.com/abdulzilah/sync-showcase](https://github.com/abdulzilah/sync-showcase): system design, offline-first case study and an interactive conflict-resolution demo ([live demo](https://abdulzilah.github.io/sync-showcase/demo/sync-center/))
-- More case studies: [offline](https://syncpartners.online/case-study) · [Telegram login](https://syncpartners.online/case-study-verification) · [continuity](https://syncpartners.online/case-study-continuity)
+Flutter · Dart · Node.js · Next.js · TypeScript · Firebase
 
-The product repositories are private. This profile is the public summary; the site and case studies are the best place to see the work.
+## Elsewhere
 
-## Contact
-
-Get in touch: [LinkedIn](https://www.linkedin.com/in/abdulelah-alsbiei)
+[LinkedIn](https://www.linkedin.com/in/abdulelah-alsbiei) · [syncpartners.online](https://syncpartners.online)
