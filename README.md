@@ -20,7 +20,7 @@ I build with AI coding agents every day, mainly Claude Code, Codex and Cursor, a
   <img src="assets/sync-partners-banner.jpg" alt="Sync Partners" width="100%" />
 </a>
 
-**[Sync Partners](https://syncpartners.online)**: a restaurant operations and ordering platform for Syria and Lebanon. Most of the interesting problems come from the environment: connections that drop mid-service, no card payments, and staff working in both Arabic and English. That pushed Sync toward an offline-first design, where restaurants keep taking orders through an outage and sort out conflicts once they're back online.
+**[Sync Partners](https://syncpartners.online)**: a restaurant operations and ordering platform for MENA. Most of the interesting problems come from the environment: connections that drop mid-service, no card payments, and staff working in both Arabic and English. That pushed Sync toward an offline-first design, where restaurants keep taking orders through an outage and sort out conflicts once they're back online.
 
 If you want to try it, the site has a walkthrough of the [manager and customer journeys](https://partners.syncpartners.online/demo) with sample data.
 
