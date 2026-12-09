@@ -4,6 +4,16 @@ I work where product and engineering meet: figuring out what's worth building, t
 
 I'm based in Damascus, Syria.
 
+## How I work
+
+I build with AI coding agents every day, mainly Claude Code, Codex and Cursor, and I switch between agents and models depending on the task. I write the specs, split the work, review every change, and keep architecture and product calls with me. I also run agent automations for the repetitive parts of the work outside code.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-E85810?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-E85810?style=for-the-badge" alt="Codex" />
+  <img src="https://img.shields.io/badge/Cursor-E85810?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+</p>
+
 ## What I'm working on
 
 <a href="https://syncpartners.online">
